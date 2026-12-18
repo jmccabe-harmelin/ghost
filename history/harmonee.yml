@@ -1,7 +1,7 @@
 url: $HARMONEE_URL
-status: up
-code: 200
-responseTime: 50
-lastUpdated: 2026-12-18T01:55:08.521Z
+status: down
+code: 403
+responseTime: 196
+lastUpdated: 2026-12-18T04:18:22.496Z
 startTime: 2023-04-29T13:48:09.000Z
 generator: Upptime <https://github.com/upptime/upptime>
