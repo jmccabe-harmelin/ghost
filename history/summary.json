@@ -4,16 +4,16 @@
     "url": "$BRIEFCASE_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "briefcase",
-    "status": "down",
-    "uptime": "49.22%",
-    "uptimeDay": "18.11%",
+    "status": "up",
+    "uptime": "49.21%",
+    "uptimeDay": "18.12%",
     "uptimeWeek": "4.74%",
-    "uptimeMonth": "67.86%",
+    "uptimeMonth": "66.99%",
     "uptimeYear": "65.90%",
     "time": 230,
-    "timeDay": 109,
-    "timeWeek": 146,
-    "timeMonth": 159,
+    "timeDay": 150,
+    "timeWeek": 157,
+    "timeMonth": 162,
     "timeYear": 230,
     "dailyMinutesDown": {
       "2026-03-28": 873,
@@ -145,7 +145,7 @@
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-17": 1437,
-      "2026-12-18": 0
+      "2026-12-18": 381
     }
   },
   {
@@ -153,16 +153,16 @@
     "url": "$HARMONEE_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "harmonee",
-    "status": "down",
-    "uptime": "99.50%",
-    "uptimeDay": "18.13%",
-    "uptimeWeek": "46.17%",
-    "uptimeMonth": "87.61%",
-    "uptimeYear": "98.87%",
+    "status": "up",
+    "uptime": "99.48%",
+    "uptimeDay": "18.14%",
+    "uptimeWeek": "42.39%",
+    "uptimeMonth": "86.74%",
+    "uptimeYear": "98.79%",
     "time": 205,
-    "timeDay": 91,
-    "timeWeek": 165,
-    "timeMonth": 175,
+    "timeDay": 133,
+    "timeWeek": 172,
+    "timeMonth": 177,
     "timeYear": 200,
     "dailyMinutesDown": {
       "2026-03-18": 285,
@@ -172,7 +172,7 @@
       "2026-12-15": 1440,
       "2026-12-14": 1326,
       "2026-12-17": 1437,
-      "2026-12-18": 0
+      "2026-12-18": 381
     }
   }
 ]
